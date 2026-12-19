@@ -1,0 +1,14 @@
+{
+  "name": "@StreamForge/types",
+  "private": true,
+  "type": "module",
+  "version": "0.0.0",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "lint": "biome check .",
+    "lint:fix": "biome check --write ."
+  },
+  "devDependencies": {
+    "@StreamForge/typescript-config": "workspace:*"
+  }
+}
