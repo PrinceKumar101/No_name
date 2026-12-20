@@ -1,6 +1,0 @@
-{
-  "extends": "@StreamForge/typescript-config/base.json",
-  "include": [
-    "src"
-  ]
-}
