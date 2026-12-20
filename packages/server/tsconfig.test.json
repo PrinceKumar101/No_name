@@ -1,0 +1,9 @@
+{
+  "extends": "@repo/typescript-config/base.json",
+  "compilerOptions": {
+    "rootDir": "./tests",
+    "outDir": "./dist-tests",
+    "types": ["node"]
+  },
+  "include": ["tests"]
+}
